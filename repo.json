@@ -1,0 +1,36 @@
+{
+  "repo": "ASUS-ZenBook-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "ASUS ZenBook",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASUS ZenBook (2 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "asus",
+    "zenbook"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/ASUS/ZenBook/UX303 UX305",
+      "slug": "asus-zenbook-ux303-ux305-efi",
+      "title_en": "ASUS ZenBook UX303 UX305",
+      "folder": "ASUS-ZenBook-UX303-UX305",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/ZenBook/UX310 UX410 UX430",
+      "slug": "asus-zenbook-ux310-ux410-ux430-efi",
+      "title_en": "ASUS ZenBook UX310 UX410 UX430",
+      "folder": "ASUS-ZenBook-UX310-UX410-UX430",
+      "version": "1.0.8"
+    }
+  ]
+}
