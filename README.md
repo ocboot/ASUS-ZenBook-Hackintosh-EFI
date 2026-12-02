@@ -17,8 +17,8 @@
 
 ## Supported Models
 
-- **ASUS ZenBook UX303 UX305** — [EFI Download](https://github.com/ocboot/ASUS-ZenBook-Hackintosh-EFI/releases/download/latest/ASUS-ZenBook-UX303-UX305-EFI.7z) · [Details](https://ocboot.com/asus-zenbook-ux303-ux305-efi/)
-- **ASUS ZenBook UX310 UX410 UX430** — [EFI Download](https://github.com/ocboot/ASUS-ZenBook-Hackintosh-EFI/releases/download/latest/ASUS-ZenBook-UX310-UX410-UX430-EFI.7z) · [Details](https://ocboot.com/asus-zenbook-ux310-ux410-ux430-efi/)
+- **ASUS ZenBook UX303 UX305** — [EFI Download](https://github.com/ocboot/ASUS-ZenBook-Hackintosh-EFI/releases/download/latest/ASUS-ZenBook-UX303-UX305-EFI.7z) · [Details](https://ocboot.com/asus-zenbook-ux303-ux305-hackintosh-efi/)
+- **ASUS ZenBook UX310 UX410 UX430** — [EFI Download](https://github.com/ocboot/ASUS-ZenBook-Hackintosh-EFI/releases/download/latest/ASUS-ZenBook-UX310-UX410-UX430-EFI.7z) · [Details](https://ocboot.com/asus-zenbook-ux310-ux410-ux430-hackintosh-efi/)
 
 ## Installation Guide
 
