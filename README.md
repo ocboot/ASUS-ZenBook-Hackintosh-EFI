@@ -1,46 +1,35 @@
-# ASUS ZenBook — OpenCore Hackintosh EFI
+<p align="center">
+  <img src="./cover.webp" alt="ASUS ZenBook Hackintosh EFI" width="720" />
+</p>
 
-[![OpenCore](https://img.shields.io/badge/OpenCore-1.0.8-blue.svg)](https://github.com/acidanthera/OpenCorePkg) [![Platform](https://img.shields.io/badge/Platform-Intel-lightgrey.svg)](https://ocboot.com) [![Models](https://img.shields.io/badge/Models-2-green.svg)](https://ocboot.com)
+<h1 align="center">ASUS ZenBook — OpenCore EFI</h1>
 
-<!-- Optional: place banner.webp in this _github/ folder and uncomment the line below -->
-<!-- ![Banner](./banner.webp) -->
+<p align="center">
+  <a href="https://github.com/acidanthera/OpenCorePkg"><img src="https://img.shields.io/badge/OpenCore-1.0.8-blue.svg" alt="OpenCore 1.0.8" /></a>
+  <img src="https://img.shields.io/badge/Platform-Intel-lightgrey.svg" alt="Intel" />
+  <a href="https://ocboot.com"><img src="https://img.shields.io/badge/Website-ocboot.com-green.svg" alt="ocboot.com" /></a>
+</p>
 
-Tested OpenCore **1.0.8** EFI configurations for **ASUS ZenBook** (Laptop, Intel).
-All configurations are maintained and updated at **[ocboot.com](https://ocboot.com)**.
+<p align="center">
+  OpenCore EFI configurations for <strong>ASUS ZenBook</strong> (Laptop, Intel).<br />
+  Full hardware specs, BIOS notes, and installation guides are available on <a href="https://ocboot.com">ocboot.com</a>.
+</p>
 
 ## Supported Models
 
-| Model | CPU | GPU | Verified macOS | Download |
-|---|---|---|---|---|
-| **ASUS ZenBook UX303 UX305** | - | - | macOS | [Download 7z](https://github.com/ocboot/ASUS-ZenBook-Hackintosh-EFI/releases/download/latest/ASUS-ZenBook-UX303-UX305-EFI.7z) · [Details](https://ocboot.com/asus-zenbook-ux303-ux305-efi/) |
-| **ASUS ZenBook UX310 UX410 UX430** | - | - | macOS | [Download 7z](https://github.com/ocboot/ASUS-ZenBook-Hackintosh-EFI/releases/download/latest/ASUS-ZenBook-UX310-UX410-UX430-EFI.7z) · [Details](https://ocboot.com/asus-zenbook-ux310-ux410-ux430-efi/) |
+- **ASUS ZenBook UX303 UX305** — [EFI Download](https://github.com/ocboot/ASUS-ZenBook-Hackintosh-EFI/releases/download/latest/ASUS-ZenBook-UX303-UX305-EFI.7z) · [Details](https://ocboot.com/asus-zenbook-ux303-ux305-efi/)
+- **ASUS ZenBook UX310 UX410 UX430** — [EFI Download](https://github.com/ocboot/ASUS-ZenBook-Hackintosh-EFI/releases/download/latest/ASUS-ZenBook-UX310-UX410-UX430-EFI.7z) · [Details](https://ocboot.com/asus-zenbook-ux310-ux410-ux430-efi/)
 
-## Model Notes & BIOS Settings
+## Installation Guide
 
-### ASUS ZenBook UX303 UX305
+- Follow the official **[Dortania OpenCore Install Guide](https://dortania.github.io/OpenCore-Install-Guide/)** for USB creation, BIOS configuration, and macOS installation.
+- Remember to generate your own unique SMBIOS (`PlatformInfo -> Generic`) before booting (serial numbers are intentionally cleared).
 
-ASUS UX305UAB
+## Disclaimer
 
-### ASUS ZenBook UX310 UX410 UX430
-
-ASUS ZenBook UX430UQ (7th-gen) running macOS Ventura 13.4.1.
-
-Vanilla single-boot installation.
-
-Wi-Fi only (no Ethernet port).
-
-7th-gen supports up to macOS Ventura, though 8GB RAM can feel sluggish; Monterey or Big Sur is recommended instead.
-
-External display output has not been tested.
-
-Everything else works well.
+- Shared for **free** for personal learning and technical exchange only. Reselling is strictly prohibited.
+- Always back up important data before modifying your EFI or installing macOS.
 
 ---
 
-## Usage
-
-1. Download the `.7z` archive for your exact model from the **[Releases](https://github.com/ocboot/ASUS-ZenBook-Hackintosh-EFI/releases)** page.
-2. Generate your own unique SMBIOS (`PlatformInfo -> Generic`) using GenSMBIOS before booting (serial numbers are intentionally cleared).
-3. Refer to the model-specific notes above for BIOS configuration.
-
-Maintained by **[OCBoot](https://ocboot.com)**.
+<p align="center">Maintained by <a href="https://ocboot.com"><strong>OCBoot</strong></a></p>
